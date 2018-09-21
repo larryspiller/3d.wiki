@@ -1,6 +1,6 @@
 You can't get around it. 3d printing is hot. The Ultimaker, Makerbot, Leapfrog, Cyrus and ZYYX are just a few examples of 3d printers. All of them heat the material to a liquid medium, after which the appliance makes it with a spray head layer for the layer on the platform. The substance is then re-hardened to a sturdy three-dimensional object. However, how do you start?
 
-## How to Design 3D Models for Printing and [where to buy 3d printer](https://passtools.com/best-3d-printer-under-1000/)
+## How to Design 3D Models for Printing and [Where to Buy 3d Printer](https://passtools.com/best-3d-printer-under-1000/)
 
 3d printer is ideal for Rapid adaptive prototyping. An excellent way to try out new things quickly, relatively cheaply, without having to look at a complicated production process or large runs.
 
