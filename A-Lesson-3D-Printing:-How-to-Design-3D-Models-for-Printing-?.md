@@ -1,5 +1,7 @@
 You can't get around it. 3d printing is hot. The Ultimaker, Makerbot, Leapfrog, Cyrus and ZYYX are just a few examples of 3d printers. All of them heat the material to a liquid medium, after which the appliance makes it with a spray head layer for the layer on the platform. The substance is then re-hardened to a sturdy three-dimensional object. However, how do you start?
 
+![Where to Buy 3d Printer](https://cdn.pixabay.com/photo/2015/02/25/11/39/robot-648622_1280.jpg)
+
 ## How to Design 3D Models for Printing and [Where to Buy 3d Printer](https://passtools.com/best-3d-printer-under-1000/)
 
 3d printer is ideal for Rapid adaptive prototyping. An excellent way to try out new things quickly, relatively cheaply, without having to look at a complicated production process or large runs.
@@ -25,3 +27,28 @@ First, try something small and with less detail. The more different shapes, the 
 2. Check if you need support structures
 Support structures are required when you want to print something that contains ' floating ' parts. If you write a loop, a support structure helps to ensure that this arc does not collapse during printing. The support structures can then be easily broken down after page. Not all software estimates whether you need these support structures. Cura, the software of the Ultimaker 2, does this.
 
+## 3D Code - G-Code Commands
+
+For each order, we will give a depiction of what the director does, determine what contentions might be required, and even provide a couple of test directions with the goal that you can perceive how it is regularly utilized. 
+
+G28 – Perform Homing Routine 
+
+G28-Homing-Sequence_smThis order advises the printer to run its homing succession, which will move the tool head to the furthest edges of the machine until the point when it contacts the end stops at these areas. The more significant part of your print records will start with this order, so the printer begins from a known area. This is additionally a valuable method to rapidly move one pivot off the beaten path, which might be helpful toward the finish of a print so you can expel your part. 
+
+Contentions: 
+
+If no claims are given, the machine will home each of the three tomahawks. You can likewise determine which correct axes you need to home by including an X, Y, or Z to the direction.
+
+Sample :
+
+`G28 ; home all axes (X, Y, and Z)`
+
+`G28 X Y ; home X and Y axes`
+
+`G28 Z ; home Z axis only`
+
+Example usage:
+
+`G90 ; use absolute positioning for the XYZ axes
+G1 X10 F3600 ; move to the X=10mm position on the bed
+G1 X20 F3600 ; move to X=20mm`
